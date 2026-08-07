@@ -30,13 +30,13 @@ Este projeto implementa uma **arquitetura ELT moderna** de ponta a ponta, simula
 ## 🖼️ Screenshots
 
 ### Airflow DAG - Graph View
-![Airflow Graph](images/airflow_graph.png)
+![Airflow Graph](images/airflow_graph.PNG)
 
 ### dbt Lineage Graph
-![Lineage](images/lineage.png)
+![Lineage](images/lineage.PNG)
 
 ### Documentação Automática
-![Docs](images/docs.png)
+![Docs](images/docs.PNG)
 
 
 ## ✨ Funcionalidades Implementadas
