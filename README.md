@@ -33,7 +33,7 @@ Este projeto implementa uma **arquitetura ELT moderna** de ponta a ponta, simula
 ![Airflow Graph](images/airflow_graph.PNG)
 
 ### dbt Lineage Graph
-![Lineage](images/lineage.PNG)
+![Lineage](images/lineage.PNG)  
 
 ### Documentação Automática
 ![Docs](images/docs.PNG)
