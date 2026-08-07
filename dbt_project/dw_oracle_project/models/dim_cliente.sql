@@ -1,0 +1,2 @@
+{{ config(materialized='table') }}
+SELECT ID_CLIENTE, NOME_CLIENTE, CIDADE, ESTADO FROM STG_CLIENTES

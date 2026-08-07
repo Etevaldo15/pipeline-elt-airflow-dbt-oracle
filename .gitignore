@@ -1,0 +1,19 @@
+# Dados e Logs (não versionar)
+logs/
+postgres_data/
+dbt_project/dw_oracle_project/target/
+dbt_project/dw_oracle_project/logs/
+dbt_project/dw_oracle_project/dbt_packages/
+
+# Ficheiros gerados
+__pycache__/
+*.pyc
+.DS_Store
+
+# Secrets (NUNCA subir passwords)
+.env
+dbt_project/dw_oracle_project/profiles.yml
+dbt_project/dw_oracle_project/.user.yml
+
+# Docker volumes
+.airflow/

@@ -1,0 +1,28 @@
+version: 2
+
+models:
+  - name: stg_vendas_raw
+    description: "Camada de staging validada antes de entrar na Fato"
+    columns:
+      - name: ID_VENDA
+        tests:
+          - unique
+          - not_null
+      - name: QUANTIDADE
+        tests:
+          - not_null
+      - name: PRECO_UNITARIO
+        tests:
+          - not_null
+
+  - name: dim_produto
+    description: "Dimensão de produtos"
+    columns:
+      - name: ID_PRODUTO
+        tests:
+          - unique
+          - not_null
+      - name: CATEGORIA
+        tests:
+          - accepted_values:
+              values: ['Eletrónicos', 'Acessórios']
