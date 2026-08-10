@@ -12,19 +12,7 @@ Este projeto implementa uma **arquitetura ELT moderna** de ponta a ponta, simula
 
 ## 🏗️ Arquitetura
 
-\`\`\`
-┌─────────────┐    ┌──────────────┐    ┌─────────────┐    ┌──────────────┐
-│  PostgreSQL │───▶│   Airflow    │───▶│   Oracle    │───▶│     dbt      │
-│    (OLTP)   │    │ (Orquestrador│    │  (Staging)  │    │(Transformação│
-│             │    │   Seguro)    │    │             │    │   + Testes)  │
-└─────────────┘    └──────────────┘    └─────────────┘    └──────────────┘
-                                                                  │
-                                                                  ▼
-                                                          ┌──────────────┐
-                                                          │ Power BI /   │
-                                                          │ Analytics    │
-                                                          └──────────────┘
-\`\`\`
+![Arquitetura de dados](images/arquitetura.png)
 
 
 ## 🖼️ Screenshots
@@ -63,28 +51,33 @@ Este projeto implementa uma **arquitetura ELT moderna** de ponta a ponta, simula
 
 ## 📂 Estrutura do Projeto
 
-\`\`\`
+```text
 airflow/
 ├── dags/
-│   └── etl_profissional.py       # DAG principal
+│   └── etl_profissional.py          # DAG principal
+│
 ├── dbt_project/
 │   └── dw_oracle_project/
 │       ├── models/
 │       │   ├── stg_vendas_raw.sql   # Camada de validação
-│       │   ├── fato_vendas.sql      # Tabela incremental
+│       │   ├── fato_vendas.sql       # Tabela incremental
 │       │   ├── dim_produto.sql
 │       │   ├── dim_cliente.sql
 │       │   ├── dim_loja.sql
 │       │   ├── dim_tempo.sql
-│       │   └── schema.yml           # Testes e descrições
+│       │   └── schema.yml            # Testes e descrições
+│       │
 │       ├── tests/
-│       │   └── is_positive.sql      # Teste customizado
-│       └── profiles.yml             # (Ignorado pelo git)
-├── docker-compose.yml
-├── init_postgres.sql              # Script de seed da base OLTP
-├── .env.example                   # Template de variáveis
+│       │   └── is_positive.sql       # Teste customizado
+│       │
+│       └── profiles.yml              # Ignorado pelo Git
+│
+├── docker-compose.yml                # Orquestração dos containers
+├── init_postgres.sql                 # Script de seed da base OLTP
+├── .env.example                      # Template de variáveis de ambiente
+├── .gitignore
 └── README.md
-\`\`\`
+```
 
 ## 🚀 Como Executar
 
