@@ -1,4 +1,4 @@
-# 🚀 Pipeline ELT Profissional: Postgres → Airflow → dbt → Oracle
+# 🚀 End-to-End Data Engineering Pipeline | Airflow + dbt + Oracle
 
 ![Python](https://img.shields.io/badge/Python-3.8+-blue?logo=python)
 ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-2.8.1-orange?logo=apache-airflow)
